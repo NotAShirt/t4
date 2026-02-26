@@ -136,6 +136,11 @@ h2{
 
     <!-- MAIN TITLE PAGE -->
     <section class="page active" id="page0">
+      <div style="text-align:center; margin-bottom:20px;">
+        <div class="heroLogo" style="margin:0 auto; width:200px; height:180px; border-radius:18px; border:1px solid rgba(214,177,95,.28); display:grid; place-items:center; background: radial-gradient(380px 220px at 50% 20%, rgba(214,177,95,.2), transparent 60%), linear-gradient(180deg, rgba(15,11,7,.8), rgba(10,7,5,.9));">
+          <img src="logo.jpeg" class="heroLogoImg" alt="The Starving Chef logo" style="width:86%; height:86%; object-fit:contain; filter: drop-shadow(0 10px 22px rgba(0,0,0,.65));">
+        </div>
+      </div>
       <h1 class="siteTitle">The Starving Chef — Iowa</h1>
       <p class="tagline">Private chef dinners • Custom menus • Free consultation • Crafted for homes, date nights, and small events.</p>
       <div class="nav">
